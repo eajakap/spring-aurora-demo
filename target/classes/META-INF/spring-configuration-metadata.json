@@ -1,0 +1,85 @@
+{
+  "groups": [
+    {
+      "name": "aurora",
+      "type": "com.example.aurora.config.AuroraProperties",
+      "sourceType": "com.example.aurora.config.AuroraProperties"
+    },
+    {
+      "name": "aurora.pool",
+      "type": "com.example.aurora.config.AuroraProperties$Pool",
+      "sourceType": "com.example.aurora.config.AuroraProperties",
+      "sourceMethod": "public com.example.aurora.config.AuroraProperties.Pool pool() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "aurora.database",
+      "type": "java.lang.String",
+      "sourceType": "com.example.aurora.config.AuroraProperties"
+    },
+    {
+      "name": "aurora.host",
+      "type": "java.lang.String",
+      "sourceType": "com.example.aurora.config.AuroraProperties"
+    },
+    {
+      "name": "aurora.iam-auth",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.example.aurora.config.AuroraProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "aurora.password",
+      "type": "java.lang.String",
+      "sourceType": "com.example.aurora.config.AuroraProperties"
+    },
+    {
+      "name": "aurora.pool.connection-timeout",
+      "type": "java.lang.Long",
+      "sourceType": "com.example.aurora.config.AuroraProperties$Pool",
+      "defaultValue": 0
+    },
+    {
+      "name": "aurora.pool.idle-timeout",
+      "type": "java.lang.Long",
+      "sourceType": "com.example.aurora.config.AuroraProperties$Pool",
+      "defaultValue": 0
+    },
+    {
+      "name": "aurora.pool.max-lifetime",
+      "type": "java.lang.Long",
+      "sourceType": "com.example.aurora.config.AuroraProperties$Pool",
+      "defaultValue": 0
+    },
+    {
+      "name": "aurora.pool.maximum-pool-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.example.aurora.config.AuroraProperties$Pool",
+      "defaultValue": 0
+    },
+    {
+      "name": "aurora.pool.minimum-idle",
+      "type": "java.lang.Integer",
+      "sourceType": "com.example.aurora.config.AuroraProperties$Pool",
+      "defaultValue": 0
+    },
+    {
+      "name": "aurora.port",
+      "type": "java.lang.Integer",
+      "sourceType": "com.example.aurora.config.AuroraProperties",
+      "defaultValue": 0
+    },
+    {
+      "name": "aurora.region",
+      "type": "java.lang.String",
+      "sourceType": "com.example.aurora.config.AuroraProperties"
+    },
+    {
+      "name": "aurora.username",
+      "type": "java.lang.String",
+      "sourceType": "com.example.aurora.config.AuroraProperties"
+    }
+  ],
+  "hints": []
+}

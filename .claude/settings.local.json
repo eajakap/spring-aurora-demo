@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"mvn --version > C:\\\\Users\\\\ajayk\\\\tmp_mvn_out.txt 2>&1\")",
+      "Read(//c/Users/ajayk/**)",
+      "Bash(powershell.exe:*)"
+    ]
+  }
+}

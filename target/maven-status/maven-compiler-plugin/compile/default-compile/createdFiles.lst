@@ -1,0 +1,9 @@
+com\example\aurora\config\AuroraProperties.class
+com\example\aurora\controller\ProductController.class
+com\example\aurora\config\AuroraProperties$Pool.class
+com\example\aurora\config\DataSourceConfig.class
+com\example\aurora\service\ProductService.class
+com\example\aurora\model\Product.class
+com\example\aurora\AuroraApplication.class
+com\example\aurora\repository\ProductRepository.class
+META-INF\spring-configuration-metadata.json

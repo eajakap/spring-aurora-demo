@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: spring-aurora-demo
+
+  # Disable Spring Boot's auto DataSource — we configure it manually
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+
+  sql:
+    init:
+      mode: always          # run schema.sql on startup
+      schema-locations: classpath:schema.sql
+
+  transaction:
+    default-timeout: 30s
+
+server:
+  port: 8080
+
+# Aurora PostgreSQL connection properties
+aurora:
+  host: ${AURORA_HOST:my-cluster.cluster-xxxx.us-east-1.rds.amazonaws.com}
+  port: ${AURORA_PORT:5432}
+  database: ${AURORA_DB:mydb}
+  username: ${AURORA_USER:appuser}
+  password: ${AURORA_PASSWORD:}      # leave empty when iam-auth=true
+  region: ${AWS_REGION:us-east-1}
+  iam-auth: ${AURORA_IAM_AUTH:false} # set true to use IAM token instead of password
+  pool:
+    maximum-pool-size: ${POOL_MAX_SIZE:10}
+    minimum-idle: ${POOL_MIN_IDLE:2}
+    connection-timeout: 30000   # ms
+    idle-timeout: 600000        # ms (10 min)
+    max-lifetime: 840000        # ms (14 min — below Aurora's 15-min IAM token expiry)
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.example.aurora: DEBUG
+    org.springframework.jdbc: DEBUG   # logs SQL statements
